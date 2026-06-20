@@ -1,0 +1,4 @@
+interface:
+  display_name: "Science Course Author"
+  short_description: "Science lessons from notes, exams, and images"
+  default_prompt: "Use $science-course-author to build a Chinese physics learning route and lesson files from my local course materials, past exams, or handwritten images."
